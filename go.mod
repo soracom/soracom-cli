@@ -2,8 +2,8 @@ module github.com/soracom/soracom-cli
 
 require (
 	github.com/bearmini/go-acl v0.0.0-20170614023114-a423b25ba3ef
-	github.com/dvsekhvalnov/jose2go v1.11.0
-	github.com/elazarl/goproxy v1.9.4
+	github.com/dvsekhvalnov/jose2go v1.13.0
+	github.com/elazarl/goproxy v1.9.5
 	github.com/getkin/kin-openapi v0.153.0
 	github.com/kennygrant/sanitize v1.2.4
 	github.com/mattn/go-shellwords v1.0.17
@@ -13,7 +13,7 @@ require (
 	github.com/spf13/pflag v1.1.0
 	github.com/stretchr/testify v1.12.1
 	github.com/tj/assert v0.0.3
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 	golang.org/x/term v0.48.0
 	gopkg.in/yaml.v2 v2.4.0
 )
