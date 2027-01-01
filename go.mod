@@ -2,11 +2,11 @@ module github.com/soracom/soracom-cli
 
 require (
 	github.com/bearmini/go-acl v0.0.0-20170614023114-a423b25ba3ef
-	github.com/dvsekhvalnov/jose2go v1.15.0
+	github.com/dvsekhvalnov/jose2go v1.16.0
 	github.com/elazarl/goproxy v1.9.5
 	github.com/getkin/kin-openapi v0.154.0
 	github.com/kennygrant/sanitize v1.2.4
-	github.com/mattn/go-shellwords v1.0.17
+	github.com/mattn/go-shellwords v1.0.18
 	github.com/mitchellh/go-homedir v1.1.0
 	github.com/pkg/errors v0.9.1
 	github.com/spf13/cobra v1.10.2
